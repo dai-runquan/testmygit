@@ -1,0 +1,27 @@
+{
+    "tasks": [
+        {
+            "type": "cppbuild",
+            "label": "MSBuild 编译",
+            "command": "MSBuild.exe",
+            "args": [
+                "${workspaceFolder}\\${workspaceFolderBasename}.sln",
+                "-t:Build",
+                "-p:Configuration=Debug",
+                "-p:Platform=x64"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$msCompile"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "使用 MSBuild 编译 Visual Studio 解决方案"
+        }
+    ],
+    "version": "2.0.0"
+}

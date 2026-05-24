@@ -1,0 +1,66 @@
+# Visual Studio generated files
+.vs/
+*.suo
+*.user
+*.sln.docstates
+
+# Build outputs
+x64/
+Debug/
+Release/
+*.obj
+*.pdb
+*.idb
+*.ilk
+*.exe
+*.log
+*.recipe
+*.lastbuildstate
+
+# Auto-generated files
+ipch/
+*.ipch
+
+# Tlogs
+*.tlog/
+
+# VC databases
+*.VC.db
+*.VC.VC.opendb
+
+# Other
+*.bak
+*.backup.json
+# Visual Studio generated files
+.vs/
+*.suo
+*.user
+*.sln.docstates
+
+# Build outputs
+x64/
+Debug/
+Release/
+*.obj
+*.pdb
+*.idb
+*.ilk
+*.exe
+*.log
+*.recipe
+*.lastbuildstate
+
+# Auto-generated files
+ipch/
+*.ipch
+
+# Tlogs
+*.tlog/
+
+# VC databases
+*.VC.db
+*.VC.VC.opendb
+
+# Other
+*.bak
+*.backup.json
